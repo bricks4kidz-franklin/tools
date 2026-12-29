@@ -327,3 +327,94 @@
 2027-07-19 | Email | Marketing email before Summer Camp Week 10
 
 2027-11-05 | Email | Marketing email invitation for Family Build Night
+
+2027-01-01 | Email | Finish Nashville ESA program enrollment | IMPORTANT
+
+
+2027-01-04 | School | Reach MNPS STEM program manager about workshops | IMPORTANT
+- 2027-01-04 | Prepare the workshop presentation for MNPS
+
+
+2027-01-04 | Email | FCS families: Happy New Year + spring enrollment push
+
+
+2027-01-15 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+- 2027-01-11 | Draft a value-first issue positioning B4K as a homeschool partner
+- 2027-01-15 | Keep the extracurricular note soft, never a pitch
+
+
+2027-01-29 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-02-12 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-02-26 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-03-12 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-03-26 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-04-09 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+2027-04-23 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-05-07 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-05-21 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-06-04 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-06-18 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-07-02 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-07-16 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-07-30 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+2027-08-13 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-08-27 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-09-10 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-09-24 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-10-08 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-10-22 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-11-05 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-11-19 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+2027-12-03 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-12-17 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-12-31 | Email | Homeschool newsletter: build challenge, home engineering idea, kid project
+
+
+2027-01-15 | Standing | Homeschool newsletters: helpful content first, soft extracurricular line at bottom, never a pitch
+
+# Add | IMPORTANT after an action title to flag it red on the board.
