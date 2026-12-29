@@ -36,9 +36,14 @@
 - 2027-01-28 | Pick the challenge and write the email
 
 2027-02-13 | Night Out | Kids Night Out launch (Valentine's)
+- 2027-01-07 | Send a marketing email to parents announcing the Feb 13 Kids Night Out launch
+- 2027-01-07 | Open the KNO Reserve buttons with the announcement email
 - 2027-01-11 | Confirm the venue
 - 2027-01-15 | Open booking and post the theme
+- 2027-01-15 | Share a Valentine's-themed save-the-date for Kids Night Out
 - 2027-01-29 | Invite past families
+- 2027-02-01 | Make a booking push for the Feb 13 Kids Night Out
+- 2027-02-08 | Send the last-call email for the Feb 13 Kids Night Out
 - 2027-02-08 | Reminder post
 - 2027-02-12 | Send booked parents address and pickup time
 
@@ -287,3 +292,38 @@
 2027-12-20 | Camp | Winter camp (dates to confirm)
 - 2027-11-15 | Confirm dates and open registration
 - 2027-12-06 | Push email
+
+2027-01-01 | Email | Winter camp thank-you and Google review request
+- 2027-01-01 | After camp ends Dec 31, thank parents and ask for an honest Google review
+
+
+2027-01-02 | Email | January newsletter: Happy New Year, 2026 builds, and this month's plans
+- 2026-12-31 | Draft the 2026 recap and January calendar
+- 2027-01-02 | Check and send the newsletter
+2027-01-01 | Standing | Schedule a marketing email before each future event
+- 2027-01-01 | Check each event has a pre-event marketing email and add one if missing
+
+
+2027-05-17 | Email | Marketing email before Memorial Day camp
+
+2027-05-18 | Email | Marketing email before Summer Camp Week 1
+
+2027-05-24 | Email | Marketing email before Summer Camp Week 2
+
+2027-05-31 | Email | Marketing email before Summer Camp Week 3
+
+2027-06-07 | Email | Marketing email before Summer Camp Week 4
+
+2027-06-14 | Email | Marketing email before Summer Camp Week 5
+
+2027-06-21 | Email | Marketing email before Summer Camp Week 6
+
+2027-06-28 | Email | Marketing email before Summer Camp Week 7
+
+2027-07-05 | Email | Marketing email before Summer Camp Week 8
+
+2027-07-12 | Email | Marketing email before Summer Camp Week 9
+
+2027-07-19 | Email | Marketing email before Summer Camp Week 10
+
+2027-11-05 | Email | Marketing email invitation for Family Build Night
