@@ -5,7 +5,7 @@ h1{font-size:22px;margin:0}h2{font-size:17px;margin:22px 0 6px;border-bottom:2px
 .row{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #ddd;cursor:pointer}.row input{width:22px;height:22px;flex:none;margin:0}.row .d{width:92px;flex:none;font-size:13px;font-weight:700}.row .t{flex:1;min-width:0}.row small{display:block;color:#555;overflow-wrap:anywhere}
 .late .d,.late .flag{color:#c00}.flag{font-weight:700;font-size:12px}.done .t{text-decoration:line-through;color:#777}.act .t{font-weight:700}.step{padding-left:18px}
 button{font:inherit;font-size:14px;border:1px solid #111;background:#fff;padding:6px 11px;margin:0 6px 6px 0}button[aria-pressed=true]{background:#111;color:#fff}
-summary{font-weight:700;padding:10px 0;cursor:pointer;border-bottom:1px solid #999}a{color:#0645ad}</style></head><body><main>
+.important .t{color:#b42318}.priority{display:inline-block;background:#b42318;color:#fff;font-weight:700;font-size:11px;padding:1px 5px;margin-right:6px;border-radius:3px;letter-spacing:.03em}summary{font-weight:700;padding:10px 0;cursor:pointer;border-bottom:1px solid #999}a{color:#0645ad}</style></head><body><main>
 <h1>Bricks 4 Kidz Franklin: action board</h1>
 <p class="sub" id="today"></p>
 <p class="sub">Ticks are saved only in this browser. To change the list for everyone, <a href="https://github.com/bricks4kidz-franklin/tools/edit/main/actions.txt">edit the action list</a> (needs the GitHub sign-in; shows here in a few minutes). Step dates are suggested.</p>
@@ -40,4 +40,10 @@ fetch('actions.txt?v='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.te
 var c=document.getElementById('clock');actions.filter(function(a){return a.type!='Monthly'&&a.date>=T}).sort(function(a,b){return a.date<b.date?-1:1}).filter(function(a){return /early bird|info email|launch|Spring break|first dibs|Week 1:/.test(a.title)}).slice(0,3).forEach(function(a){var d=el('div');d.appendChild(el('b',days(a.date)+' days'));d.appendChild(el('span',a.title+', '+fm(a.date)));c.appendChild(d)});
 var types=['All'];actions.forEach(function(a){if(types.indexOf(a.type)<0)types.push(a.type)});var f=document.getElementById('filters');types.forEach(function(k){var b=el('button',k);b.type='button';b.setAttribute('aria-pressed',k==type);b.onclick=function(){type=k;[].forEach.call(f.children,function(x){x.setAttribute('aria-pressed',x.textContent==k)});render()};f.appendChild(b)});
 open[T.slice(0,7)]=true;open['2027-01']=true;render()}).catch(function(){document.getElementById('next').textContent='The action list did not load. Refresh the page.'});
-</script></body></html>
+
+var parseBase=parse;
+parse=function(txt){parseBase(txt);actions.forEach(function(a){if(/\s*\|\s*IMPORTANT$/i.test(a.title)){a.important=true;a.title=a.title.replace(/\s*\|\s*IMPORTANT$/i,'');a.text=a.title;a.id=a.date+'|'+a.title}})};
+
+  var parseMarkerBase=parse;
+  parse=function(txt){parseMarkerBase(txt);actions.forEach(function(a){var marker='| IMPORTANT';if(a.title.slice(-marker.length)===marker){a.important=true;a.title=a.title.slice(0,-marker.length).trim();a.text=a.title;a.id=a.date+'|'+a.title}})};var rowBase=row;
+row=function(i,context){var r=rowBase(i,context);if(i.important){r.classList.add('important');var badge=el('strong','IMPORTANT','priority'),title=r.querySelector('.t');if(title)title.insertBefore(badge,title.firstChild)}return r};</script></body></html>
