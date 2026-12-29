@@ -16,9 +16,9 @@
 - 2027-01-05 | Write it with the new 2027 builds
 - 2027-01-08 | Test send to our own inbox first
 
-2027-01-11 | Email | Update-your-child's-info email with $20 summer camp thank-you
+2027-01-11 | Email | Update-your-info email
 - 2027-01-04 | Write the email: tap Edit by your child's name, fill School and Grade, tap X. Say it comes from noreply@bricks4kidznow.com
-- 2027-01-05 | Create the coupon, set an end date, no stacking with the $50
+- 2027-01-05 | Finish the email details and check them
 - 2027-01-08 | Test send to our own inbox first
 - 2027-01-25 | Second send to people who did not open
 
