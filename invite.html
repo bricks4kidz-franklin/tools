@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>LEGO Birthday Invitation Maker (demo) | Bricks 4 Kidz</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700;800&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{margin:0;background:#EEF6FC;color:#1B2A34;font-family:Barlow,Arial,sans-serif;line-height:1.45}
+.wrap{max-width:980px;margin:0 auto;background:#fff}
+.demo{background:#1B2A34;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.brand{display:flex;align-items:center;gap:12px;padding:10px 16px;font-weight:700;color:#094BA7}.brand img{height:54px}
+.hero{background:#094BA7;color:#fff;padding:22px 16px}.hero h1{margin:0 0 6px;font-size:30px;text-transform:uppercase;line-height:1.1}.hero h1 span{color:#FFD500}.hero p{margin:0}
+.box{padding:18px 16px}h2{color:#094BA7;text-transform:uppercase;margin:0 0 12px;font-size:21px}
+label.f{display:block;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:#094BA7;margin-bottom:12px}
+.f input,.f select{display:block;width:100%;margin-top:4px;padding:11px;font:16px Barlow,Arial,sans-serif;border:2px solid #094BA7;border-radius:0;background:#fff;color:#1B2A34}
+button,.btn{font:700 16px Barlow,Arial,sans-serif;text-transform:uppercase;border:0;padding:13px 18px;background:#094BA7;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+.green{background:#10AE4E}.yellow{background:#FFD500;color:#000}
+.ck{display:flex;gap:10px;font-size:14px;margin-bottom:12px}.ck input{width:20px;height:20px;flex:none;margin:0}
+.gate{border:3px solid #10AE4E;padding:14px;margin-top:16px}.gate[hidden],[hidden]{display:none!important}
+.note{font-size:13px;color:#555}.ok{color:#0a7a37;font-weight:700}
+.foot{font-size:12px;color:#555;padding:14px 16px 20px;border-top:4px solid #FFD500}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:700px){.grid{grid-template-columns:1fr}}canvas{width:100%;height:auto;box-shadow:0 4px 18px rgba(0,0,0,.2)}</style></head><body><div class="wrap">
+<div class="demo">DEMO for review. Nothing you type here is sent or saved.</div>
+<div class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDQ2MSAzNTQiIHdpZHRoPSI0NjEiIGhlaWdodD0iMzU0Ij48c3R5bGU+LmF7ZmlsbDojMTBhZTRlfS5ie2ZpbGw6IzAwN2NjNn0uY3tmaWxsOiNlNzI4NDB9LmR7ZmlsbDojZmZmfTwvc3R5bGU+PHBhdGggY2xhc3M9ImEiIGQ9Im0xMTUuOSAzNTMuMmgtMTE1LjZ2LTE2NC41aDExNS42eiIvPjxwYXRoIGNsYXNzPSJiIiBkPSJtNDYwLjEgMzUzLjJoLTM0NC42di0xNjQuNWgzNDQuNnoiLz48cGF0aCBjbGFzcz0iYyIgZD0ibTQ2MC4xIDIzLjh2MTY3LjFoLTQ1OS44di0xNjcuMWgyNXYtMTguNGMwLTMgMi40LTUuNSA1LjQtNS41aDU0LjFjMyAwIDUuNCAyLjUgNS40IDUuNXYxOC40aDUwLjN2LTE4LjRjMC0zIDIuNC01LjUgNS40LTUuNWg1NC4xYzMgMCA1LjQgMi41IDUuNCA1LjV2MTguNGg1MC4ydi0xOC40YzAtMyAyLjUtNS41IDUuNS01LjVoNTQuMWMzIDAgNS40IDIuNSA1LjQgNS41djE4LjRoNDkuNXYtMTguNGMwLTMgMi41LTUuNSA1LjUtNS41aDU0LjFjMyAwIDUuNCAyLjUgNS40IDUuNXYxOC40eiIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xhc3M9ImQiIGQ9Im0yNy42IDE1MC43di0xMTguMmgzMC44djIzLjdoMjNxMTUuNCAwIDE1LjMgMTEuOXY3MC45cTAuMSAxMS43LTE1LjMgMTEuN3ptMzguMy03MC42cTAtMC4zLTAuMy0wLjNoLTcuM3Y0Ny40aDcuM3EwLjMgMCAwLjMtMC4zeiIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xhc3M9ImQiIGQ9Im0yMTEuOSAxNTYuN3YyMy41aC01My45cS0xNS40IDAtMTUuNC0xMS43di01NS40cTAtMC4zLTAuMy0wLjNoLTcuMnYzNy45aC0zMC44di05NC41aDUzLjdxMTUuMyAwIDE1LjMgMTEuOXYyNy42cTAgNi44LTcuNiA3LjcgNy43IDEgNy43IDcuOHY0NS4ycTAgMC4zIDAuMyAwLjN6bS02OS4zLTc2LjZxMC0wLjMtMC4zLTAuM2gtNy4ydjE0LjJoNy4ycTAuMyAwIDAuMy0wLjJ6Ii8+PHBhdGggY2xhc3M9ImQiIGQ9Im0yMzQuNiAxNTAuN3EtMTUuNCAwLTE1LjQtMTEuN3YtNzAuOXEwLTExLjkgMTUuNC0xMS45aDM4LjNxMTUuNCAwIDE1LjQgMTEuOXYyOGgtMzAuOHYtMTZxMC0wLjMtMC4zLTAuM2gtN3EtMC4zIDAtMC4zIDAuM3Y0Ni44cTAgMC4zIDAuMyAwLjNoN3EwLjMgMCAwLjMtMC4zdi0yMmgzMC44djM0LjFxMCAxMS43LTE1LjQgMTEuN3oiLz48cGF0aCBjbGFzcz0iZCIgZD0ibTMzNS41IDE1MC43bC0xMC4xLTI1LjN2MjUuM2gtMjkuN3YtOTQuNWgyOS43djI0LjFsOS4yLTI0LjFoMzIuNGwtMjEuMSA0NS41IDIyIDQ5eiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMzg2LjYgMTUwLjdxLTE1LjQgMC0xNS40LTExLjd2LTE3LjdoMzAuOHY1LjZxMCAwLjMgMC4zIDAuM2g2LjlxMC4zIDAgMC4zLTAuM3YtMTEuMnEwLTAuMy0wLjMtMC4zaC0yMi42cS0xNS40IDAtMTUuNC0xMnYtMzUuM3EwLTExLjkgMTUuNC0xMS45aDM4LjNxMTUuNCAwIDE1LjQgMTEuOXYxNy41aC0zMC44di01LjVxMC0wLjMtMC4zLTAuM2gtNi45cS0wLjMgMC0wLjMgMC4zdjExLjNxMCAwLjMgMC4zIDAuM2gyMi42cTE1LjQgMCAxNS40IDExLjd2MzUuNnEwIDExLjctMTUuNCAxMS43eiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMTgxIDg2LjRoMzAuOHY2NC4zaC0zMC44eiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMjExLjggNzkuMmgtMzAuOHYtMjNoMzAuOHoiLz48cGF0aCBjbGFzcz0iZCIgZD0ibTYyLjIgMzM0Ljd2LTI5LjJoLTQyLjR2LTc1LjZoMzQuMXY0OS40aDguM3YtNDkuNGgzNC4xdjQ5LjRoOC43djI2LjJoLTguN3YyOS4yeiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMTg4LjkgMzM0LjdsLTExLjEtMjguMXYyOC4xaC0zMi45di0xMDQuOGgzMi45djI2LjhsMTAuMi0yNi44aDM1LjhsLTIzLjQgNTAuNSAyNC40IDU0LjN6Ii8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGFzcz0iZCIgZD0ibTI4OC4xIDMzNC43cS04LjkgMC0xMy0zLjItNC4xLTMuMi00LjEtOS44di03OC41cTAtMTMuMyAxNy4xLTEzLjNoMjUuNHYtMjYuMmgzNC4xdjEzMXptMjUuNC03OC41aC04LjFxLTAuMyAwLTAuMyAwLjN2NTEuOHEwIDAuMyAwLjMgMC4zaDguMXoiLz48cGF0aCBjbGFzcz0iZCIgZD0ibTM1NS42IDMzNC43di0yNi45bDM2LjUtNTEuNmgtMzYuNXYtMjYuM2g3Ni41djI0LjVsLTM1LjQgNTQuMmgzNS40djI2LjF6Ii8+PHBhdGggY2xhc3M9ImQiIGQ9Im0yNjIuOCAyNTYuNGgtMzR2LTI2LjVoMzR6Ii8+PHBhdGggY2xhc3M9ImQiIGQ9Im0yMjguOCAyNjMuNmgzNHY3MS4xaC0zNHoiLz48L3N2Zz4=" alt="Bricks 4 Kidz logo"><span>Franklin, TN</span></div>
+<div class="hero"><h1>Party invite <span>maker</span></h1><p>Make a printable LEGO® building party invitation in a minute. Free.</p></div><div class="box grid"><div>
+<h2>1. Tell us about the party</h2>
+<label class="f">Birthday kid's first name<input id="kid" maxlength="16" value="Sam"></label>
+<label class="f">Turning<select id="age"></select></label>
+<label class="f">Date<input id="date" type="date" value="2027-02-20"></label>
+<label class="f">Time<input id="time" type="time" value="14:00"></label>
+<label class="f">Where<select id="where"><option value="home">At our home</option><option value="studio">Dance Mania Studio, Franklin</option><option value="other">Somewhere else</option></select></label>
+<label class="f" id="addrw">Address<input id="addr" maxlength="48" placeholder="123 Main St, Franklin"></label>
+<label class="f">RSVP to<input id="rsvp" maxlength="40" placeholder="Mom: 615-555-0100"></label>
+<label class="f">Color<select id="col"><option value="#094BA7">Blue</option><option value="#D01012">Red</option><option value="#10AE4E">Green</option><option value="#7B2D8E">Purple</option></select></label>
+</div><div><h2>2. See your invitation</h2><canvas id="cv" width="1500" height="2100"></canvas>
+<div class="gate"><h2>3. Get the printable PDF</h2>
+<label class="f">Your email<input id="em" type="email" placeholder="you@example.com"></label>
+<label class="ck"><input id="news" type="checkbox">Send me party ideas and camp dates from Bricks 4 Kidz (optional)</label>
+<button class="green" id="go">Download invitation PDF</button><p id="st" class="note">5 x 7 inches, ready to print.</p></div>
+<p>Want us to run the party? <a href="https://bricks4kidz.us/tennessee-franklin/birthday-parties/">See birthday party packages</a></p></div></div>
+<div class="foot">© 2026 Bricks 4 Kidz Franklin · (615) 931-7750 · <a href="https://bricks4kidz.us/tennessee-franklin/">bricks4kidz.us</a><br>LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this page.</div></div>
+<script>
+function emailOk(v){return /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v.trim())}
+function $(i){return document.getElementById(i)}
+function makePdf(cv,name,wpt,hpt){var d=atob(cv.toDataURL('image/jpeg',.93).split(',')[1]),o=[],s='%PDF-1.4\n';
+function add(x){o.push(s.length);s+=o.length+' 0 obj\n'+x+'\nendobj\n'}
+add('<</Type/Catalog/Pages 2 0 R>>');add('<</Type/Pages/Kids[3 0 R]/Count 1>>');
+add('<</Type/Page/Parent 2 0 R/MediaBox[0 0 '+wpt+' '+hpt+']/Resources<</XObject<</I 4 0 R>>>>/Contents 5 0 R>>');
+add('<</Type/XObject/Subtype/Image/Width '+cv.width+'/Height '+cv.height+'/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length '+d.length+'>>\nstream\n'+d+'\nendstream');
+var c='q '+wpt+' 0 0 '+hpt+' 0 0 cm /I Do Q';add('<</Length '+c.length+'>>\nstream\n'+c+'\nendstream');
+var x=s.length;s+='xref\n0 6\n0000000000 65535 f \n';o.forEach(function(n){s+=('000000000'+n).slice(-10)+' 00000 n \n'});
+s+='trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n'+x+'\n%%EOF';
+var b=new Uint8Array(s.length);for(var i=0;i<s.length;i++)b[i]=s.charCodeAt(i)&255;
+var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([b],{type:'application/pdf'}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
+function brick(x,px,py,w,h,col){x.fillStyle=col;x.fillRect(px,py,w,h);var u=h;for(var i=0;i<Math.round(w/u);i++){var cx=px+u*i+u/2,cy=py+h/2;x.beginPath();x.arc(cx+u*.04,cy+u*.05,u*.3,0,7);x.fillStyle='rgba(0,0,0,.22)';x.fill();x.beginPath();x.arc(cx,cy,u*.3,0,7);x.fillStyle=col;x.fill();x.strokeStyle='rgba(255,255,255,.45)';x.lineWidth=u*.04;x.stroke()}}
+
+for(var a=4;a<=13;a++)$('age').add(new Option(a,a));$('age').value=7;
+function fit(x,t,y,size,w,col,weight){var s=size;do{x.font=(weight||800)+' '+s+'px Barlow,Arial';s-=4}while(x.measureText(t).width>w&&s>20);x.fillStyle=col;x.textAlign='center';x.fillText(t,750,y)}
+function draw(){var x=$('cv').getContext('2d'),c=$('col').value,P=['#D01012','#FFD500','#0055BF','#10AE4E','#F57C00'];
+x.fillStyle=c;x.fillRect(0,0,1500,2100);x.fillStyle='#fff';x.fillRect(70,150,1360,1800);
+var i;for(i=0;i<10;i++){brick(x,i*150+3,20,144,72,P[i%5]);brick(x,i*150+3,2008,144,72,P[(i+2)%5])}
+fit(x,"YOU'RE INVITED TO",320,70,1200,'#1B2A34',700);
+fit(x,($('kid').value.trim()||'Our Builder').toUpperCase()+"'S",500,200,1200,c);
+fit(x,'BRICK BUILDING PARTY',640,110,1220,'#1B2A34');
+var bx=550,by=720;brick(x,bx,by,400,100,'#D01012');brick(x,bx-100,by+104,300,100,'#FFD500');brick(x,bx+204,by+104,396,100,'#10AE4E');brick(x,bx-100,by+208,700,100,'#0055BF');
+fit(x,'Turning '+$('age').value+'!',1170,120,1100,c);
+var d=$('date').value,ds='Date to come';if(d){var p=d.split('-');ds=new Date(p[0],p[1]-1,p[2]).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}
+var t=$('time').value,ts='';if(t){var q=t.split(':'),h=+q[0];ts=((h%12)||12)+':'+q[1]+(h<12?' AM':' PM')}
+fit(x,ds,1340,80,1200,'#1B2A34');fit(x,ts,1440,80,1200,'#1B2A34',700);
+var w=$('where').value;$('addrw').hidden=w=='studio';
+var l1=w=='studio'?'Dance Mania Studio':w=='home'?'At our home':($('addr').value||'Place to come'),l2=w=='studio'?'215 Gothic Ct #102, Franklin, TN 37067':w=='home'?$('addr').value:'';
+fit(x,l1,1580,70,1200,c);fit(x,l2,1665,54,1200,'#1B2A34',400);
+if($('rsvp').value.trim())fit(x,'RSVP: '+$('rsvp').value.trim(),1790,58,1200,'#1B2A34',700);
+fit(x,'Party ideas by Bricks 4 Kidz Franklin · bricks4kidz.us/tennessee-franklin',1910,32,1260,'#666',400)}
+document.querySelectorAll('input,select').forEach(function(e){e.addEventListener('input',draw)});draw();document.fonts&&document.fonts.load('800 100px Barlow').then(draw);document.fonts&&document.fonts.ready.then(draw);
+$('go').onclick=function(){var s=$('st');if(!emailOk($('em').value)){s.textContent='Enter your email to get the PDF.';s.className='note';$('em').focus();return}draw();makePdf($('cv'),'party-invitation.pdf',360,504);s.textContent='Your PDF is downloading. (Demo: your email was not sent anywhere.)';s.className='ok'};
+</script></body></html>
