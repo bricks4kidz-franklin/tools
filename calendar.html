@@ -1,73 +1,43 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Marketing Calendar (demo) | Bricks 4 Kidz</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700;800&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{margin:0;background:#EEF6FC;color:#1B2A34;font-family:Barlow,Arial,sans-serif;line-height:1.45}
-.wrap{max-width:980px;margin:0 auto;background:#fff}
-.demo{background:#1B2A34;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
-.brand{display:flex;align-items:center;gap:12px;padding:10px 16px;font-weight:700;color:#094BA7}.brand img{height:54px}
-.hero{background:#094BA7;color:#fff;padding:22px 16px}.hero h1{margin:0 0 6px;font-size:30px;text-transform:uppercase;line-height:1.1}.hero h1 span{color:#FFD500}.hero p{margin:0}
-.box{padding:18px 16px}h2{color:#094BA7;text-transform:uppercase;margin:0 0 12px;font-size:21px}
-label.f{display:block;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:#094BA7;margin-bottom:12px}
-.f input,.f select{display:block;width:100%;margin-top:4px;padding:11px;font:16px Barlow,Arial,sans-serif;border:2px solid #094BA7;border-radius:0;background:#fff;color:#1B2A34}
-button,.btn{font:700 16px Barlow,Arial,sans-serif;text-transform:uppercase;border:0;padding:13px 18px;background:#094BA7;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
-.green{background:#10AE4E}.yellow{background:#FFD500;color:#000}
-.ck{display:flex;gap:10px;font-size:14px;margin-bottom:12px}.ck input{width:20px;height:20px;flex:none;margin:0}
-.gate{border:3px solid #10AE4E;padding:14px;margin-top:16px}.gate[hidden],[hidden]{display:none!important}
-.note{font-size:13px;color:#555}.ok{color:#0a7a37;font-weight:700}
-.foot{font-size:12px;color:#555;padding:14px 16px 20px;border-top:4px solid #FFD500}.next{border:3px solid #FFD500;padding:12px;margin-bottom:12px}.step{display:flex;gap:10px;border-left:8px solid;background:#EEF6FC;padding:8px 10px;margin-bottom:8px}.step input{width:22px;height:22px;flex:none}.step span span,.step small,.step b{display:block}.late{color:#D01012}
-.chip{padding:7px 12px;font-size:13px;margin:0 6px 6px 0}.nav{display:flex;justify-content:space-between;align-items:center;margin:8px 0}.nav h2{margin:0}
-#grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.dh{font-weight:700;font-size:12px;text-align:center}.day{background:#EEF6FC;min-height:86px;padding:3px;cursor:pointer;overflow:hidden}.today{outline:3px solid #FFD500}.sel{outline:3px solid #094BA7}.day>span{font-size:12px;font-weight:700}
-.day i{display:block;font-style:normal;font-size:11px;line-height:1.15;color:#fff;padding:2px;margin-top:2px;max-height:30px;overflow:hidden}.day i.st{color:#1B2A34;background:#fff;border:2px solid}
-@media(max-width:600px){.day{min-height:48px}.day i{font-size:0;height:7px;padding:0}.day i.st{height:7px;border-width:2px}}</style></head><body><div class="wrap">
-<div class="demo">DEMO for review. Made-up data. Nothing is sent anywhere.</div>
-<div class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDQ2MSAzNTQiIHdpZHRoPSI0NjEiIGhlaWdodD0iMzU0Ij48c3R5bGU+LmF7ZmlsbDojMTBhZTRlfS5ie2ZpbGw6IzAwN2NjNn0uY3tmaWxsOiNlNzI4NDB9LmR7ZmlsbDojZmZmfTwvc3R5bGU+PHBhdGggY2xhc3M9ImEiIGQ9Im0xMTUuOSAzNTMuMmgtMTE1LjZ2LTE2NC41aDExNS42eiIvPjxwYXRoIGNsYXNzPSJiIiBkPSJtNDYwLjEgMzUzLjJoLTM0NC42di0xNjQuNWgzNDQuNnoiLz48cGF0aCBjbGFzcz0iYyIgZD0ibTQ2MC4xIDIzLjh2MTY3LjFoLTQ1OS44di0xNjcuMWgyNXYtMTguNGMwLTMgMi40LTUuNSA1LjQtNS41aDU0LjFjMyAwIDUuNCAyLjUgNS40IDUuNXYxOC40aDUwLjN2LTE4LjRjMC0zIDIuNC01LjUgNS40LTUuNWg1NC4xYzMgMCA1LjQgMi41IDUuNCA1LjV2MTguNGg1MC4ydi0xOC40YzAtMyAyLjUtNS41IDUuNS01LjVoNTQuMWMzIDAgNS40IDIuNSA1LjQgNS41djE4LjRoNDkuNXYtMTguNGMwLTMgMi41LTUuNSA1LjUtNS41aDU0LjFjMyAwIDUuNCAyLjUgNS40IDUuNXYxOC40eiIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xhc3M9ImQiIGQ9Im0yNy42IDE1MC43di0xMTguMmgzMC44djIzLjdoMjNxMTUuNCAwIDE1LjMgMTEuOXY3MC45cTAuMSAxMS43LTE1LjMgMTEuN3ptMzguMy03MC42cTAtMC4zLTAuMy0wLjNoLTcuM3Y0Ny40aDcuM3EwLjMgMCAwLjMtMC4zeiIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xhc3M9ImQiIGQ9Im0yMTEuOSAxNTYuN3YyMy41aC01My45cS0xNS40IDAtMTUuNC0xMS43di01NS40cTAtMC4zLTAuMy0wLjNoLTcuMnYzNy45aC0zMC44di05NC41aDUzLjdxMTUuMyAwIDE1LjMgMTEuOXYyNy42cTAgNi44LTcuNiA3LjcgNy43IDEgNy43IDcuOHY0NS4ycTAgMC4zIDAuMyAwLjN6bS02OS4zLTc2LjZxMC0wLjMtMC4zLTAuM2gtNy4ydjE0LjJoNy4ycTAuMyAwIDAuMy0wLjJ6Ii8+PHBhdGggY2xhc3M9ImQiIGQ9Im0yMzQuNiAxNTAuN3EtMTUuNCAwLTE1LjQtMTEuN3YtNzAuOXEwLTExLjkgMTUuNC0xMS45aDM4LjNxMTUuNCAwIDE1LjQgMTEuOXYyOGgtMzAuOHYtMTZxMC0wLjMtMC4zLTAuM2gtN3EtMC4zIDAtMC4zIDAuM3Y0Ni44cTAgMC4zIDAuMyAwLjNoN3EwLjMgMCAwLjMtMC4zdi0yMmgzMC44djM0LjFxMCAxMS43LTE1LjQgMTEuN3oiLz48cGF0aCBjbGFzcz0iZCIgZD0ibTMzNS41IDE1MC43bC0xMC4xLTI1LjN2MjUuM2gtMjkuN3YtOTQuNWgyOS43djI0LjFsOS4yLTI0LjFoMzIuNGwtMjEuMSA0NS41IDIyIDQ5eiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMzg2LjYgMTUwLjdxLTE1LjQgMC0xNS40LTExLjd2LTE3LjdoMzAuOHY1LjZxMCAwLjMgMC4zIDAuM2g2LjlxMC4zIDAgMC4zLTAuM3YtMTEuMnEwLTAuMy0wLjMtMC4zaC0yMi42cS0xNS40IDAtMTUuNC0xMnYtMzUuM3EwLTExLjkgMTUuNC0xMS45aDM4LjNxMTUuNCAwIDE1LjQgMTEuOXYxNy41aC0zMC44di01LjVxMC0wLjMtMC4zLTAuM2gtNi45cS0wLjMgMC0wLjMgMC4zdjExLjNxMCAwLjMgMC4zIDAuM2gyMi42cTE1LjQgMCAxNS40IDExLjd2MzUuNnEwIDExLjctMTUuNCAxMS43eiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMTgxIDg2LjRoMzAuOHY2NC4zaC0zMC44eiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMjExLjggNzkuMmgtMzAuOHYtMjNoMzAuOHoiLz48cGF0aCBjbGFzcz0iZCIgZD0ibTYyLjIgMzM0Ljd2LTI5LjJoLTQyLjR2LTc1LjZoMzQuMXY0OS40aDguM3YtNDkuNGgzNC4xdjQ5LjRoOC43djI2LjJoLTguN3YyOS4yeiIvPjxwYXRoIGNsYXNzPSJkIiBkPSJtMTg4LjkgMzM0LjdsLTExLjEtMjguMXYyOC4xaC0zMi45di0xMDQuOGgzMi45djI2LjhsMTAuMi0yNi44aDM1LjhsLTIzLjQgNTAuNSAyNC40IDU0LjN6Ii8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGFzcz0iZCIgZD0ibTI4OC4xIDMzNC43cS04LjkgMC0xMy0zLjItNC4xLTMuMi00LjEtOS44di03OC41cTAtMTMuMyAxNy4xLTEzLjNoMjUuNHYtMjYuMmgzNC4xdjEzMXptMjUuNC03OC41aC04LjFxLTAuMyAwLTAuMyAwLjN2NTEuOHEwIDAuMyAwLjMgMC4zaDguMXoiLz48cGF0aCBjbGFzcz0iZCIgZD0ibTM1NS42IDMzNC43di0yNi45bDM2LjUtNTEuNmgtMzYuNXYtMjYuM2g3Ni41djI0LjVsLTM1LjQgNTQuMmgzNS40djI2LjF6Ii8+PHBhdGggY2xhc3M9ImQiIGQ9Im0yNjIuOCAyNTYuNGgtMzR2LTI2LjVoMzR6Ii8+PHBhdGggY2xhc3M9ImQiIGQ9Im0yMjguOCAyNjMuNmgzNHY3MS4xaC0zNHoiLz48L3N2Zz4=" alt="Bricks 4 Kidz logo"><span>Franklin, TN</span></div>
-<div class="hero"><h1>Marketing <span>calendar</span></h1><p>Every camp, night out, fundraiser and school window, with the steps to do before each one.</p></div><div class="box"><p class="note">Example dates and steps, made up for this demo. Tick a step or add an event: it stays only in this browser.</p>
-<div class="next"><h2>Do next</h2><div id="next"></div></div>
-<p class="note">Pretend today is <input type="date" id="today" value="2027-01-04"></p>
-<div id="filters"></div><div class="nav"><button id="prev" aria-label="Previous month">‹</button><h2 id="mt"></h2><button id="nx" aria-label="Next month">›</button></div>
-<div id="grid"></div><p class="note">Solid = event day. Outlined = a marketing step due.</p><div id="detail"></div>
-<div class="gate"><h2>Add an event</h2><label class="f">Name<input id="an" maxlength="40"></label><label class="f">Type<select id="at"></select></label><label class="f">Date<input id="ad" type="date"></label><button class="green" id="add">Add with its reminders</button><p id="st" class="note"></p></div>
-<p><button id="ics">Put all reminders in my phone calendar</button> <a href="#" id="reset">Reset demo</a></p></div>
-<div class="foot">© 2026 Bricks 4 Kidz Franklin · (615) 931-7750 · <a href="https://bricks4kidz.us/tennessee-franklin/">bricks4kidz.us</a><br>LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this page.</div></div>
-<script>
-function emailOk(v){return /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v.trim())}
-function $(i){return document.getElementById(i)}
-function makePdf(cv,name,wpt,hpt){var d=atob(cv.toDataURL('image/jpeg',.93).split(',')[1]),o=[],s='%PDF-1.4\n';
-function add(x){o.push(s.length);s+=o.length+' 0 obj\n'+x+'\nendobj\n'}
-add('<</Type/Catalog/Pages 2 0 R>>');add('<</Type/Pages/Kids[3 0 R]/Count 1>>');
-add('<</Type/Page/Parent 2 0 R/MediaBox[0 0 '+wpt+' '+hpt+']/Resources<</XObject<</I 4 0 R>>>>/Contents 5 0 R>>');
-add('<</Type/XObject/Subtype/Image/Width '+cv.width+'/Height '+cv.height+'/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length '+d.length+'>>\nstream\n'+d+'\nendstream');
-var c='q '+wpt+' 0 0 '+hpt+' 0 0 cm /I Do Q';add('<</Length '+c.length+'>>\nstream\n'+c+'\nendstream');
-var x=s.length;s+='xref\n0 6\n0000000000 65535 f \n';o.forEach(function(n){s+=('000000000'+n).slice(-10)+' 00000 n \n'});
-s+='trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n'+x+'\n%%EOF';
-var b=new Uint8Array(s.length);for(var i=0;i<s.length;i++)b[i]=s.charCodeAt(i)&255;
-var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([b],{type:'application/pdf'}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
-function brick(x,px,py,w,h,col){x.fillStyle=col;x.fillRect(px,py,w,h);var u=h;for(var i=0;i<Math.round(w/u);i++){var cx=px+u*i+u/2,cy=py+h/2;x.beginPath();x.arc(cx+u*.04,cy+u*.05,u*.3,0,7);x.fillStyle='rgba(0,0,0,.22)';x.fill();x.beginPath();x.arc(cx,cy,u*.3,0,7);x.fillStyle=col;x.fill();x.strokeStyle='rgba(255,255,255,.45)';x.lineWidth=u*.04;x.stroke()}}
-
-var T={camp:['Camp','#094BA7',[[56,'Open registration and update the camp page'],[42,'Email past camp families'],[21,'Post kids\' builds, share the sign-up link'],[7,'"Last spots" text to families who opted in'],[2,'Send parents what to bring']]],
-kno:['Kids Night Out','#7B2D8E',[[28,'Post the theme and date'],[14,'Text past families'],[5,'Reminder post, spots left'],[1,'Send booked parents the address and pickup time']]],
-fund:['Fundraiser','#10AE4E',[[60,'Ask the school or group for a date'],[30,'Send the flyer to the host'],[14,'Confirm volunteers and supplies'],[3,'Host reminds families']]],
-school:['School window','#F57C00',[[30,'List the schools to contact'],[14,'Email principals and parent groups'],[7,'Follow up by phone']]]};
-var BASE=[['Spring Break Camp','camp','2027-03-15'],['Summer Camp Week 1','camp','2027-05-31'],['Fall Break Camp','camp','2027-10-11'],['Kids Night Out','kno','2027-01-30'],['Kids Night Out','kno','2027-02-20'],['Kids Night Out','kno','2027-03-20'],['Spring Fundraiser','fund','2027-03-05'],['Fall Fundraiser','fund','2027-09-17'],['After-school pitch window','school','2027-02-08'],['Fall clubs pitch window','school','2027-08-02']];
-var S={added:[],done:{}};try{S=JSON.parse(localStorage.b4kcal)||S}catch(e){}
-function save(){try{localStorage.b4kcal=JSON.stringify(S)}catch(e){}}
-var off={},cur=new Date(2027,0,1),sel=null;
-function d(s){var p=s.split('-');return new Date(p[0],p[1]-1,p[2])}
-function iso(x){return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2)}
-function fm(s){return d(s).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}
-function events(){return BASE.concat(S.added).filter(function(e){return !off[e[1]]})}
-function steps(e){return T[e[1]][2].map(function(s){var x=d(e[2]);x.setDate(x.getDate()-s[0]);return {date:iso(x),text:s[1],n:s[0],ev:e,id:e[0]+'|'+e[2]+'|'+s[0]}})}
-function allSteps(){return [].concat.apply([],events().map(steps)).sort(function(a,b){return a.date<b.date?-1:1})}
-function el(t,txt,c){var e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;return e}
-function row(s){var l=el('label',null,'step'),c=document.createElement('input');c.type='checkbox';c.checked=!!S.done[s.id];c.onchange=function(){S.done[s.id]=c.checked;save();render()};l.style.borderColor=T[s.ev[1]][1];
-var late=!c.checked&&s.date<$('today').value;var t=el('span');t.appendChild(el('b',fm(s.date)+(late?' · LATE':''),late?'late':''));t.appendChild(el('span',s.text));t.appendChild(el('small',s.ev[0]+', '+fm(s.ev[2])+' ('+s.n+(s.n==1?' day':' days')+' before)'));l.appendChild(c);l.appendChild(t);return l}
-function render(){var td=$('today').value,n=$('next');n.textContent='';var up=allSteps().filter(function(s){return !S.done[s.id]&&s.ev[2]>=td});var late=up.filter(function(s){return s.date<td}),soon=up.filter(function(s){return s.date>=td});late.slice(-3).concat(soon.slice(0,4)).forEach(function(s){n.appendChild(row(s))});
-$('mt').textContent=cur.toLocaleDateString('en-US',{month:'long',year:'numeric'});var g=$('grid');g.textContent='';['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(function(x){g.appendChild(el('div',x,'dh'))});
-for(var i=0;i<cur.getDay();i++)g.appendChild(el('div'));var last=new Date(cur.getFullYear(),cur.getMonth()+1,0).getDate(),st=allSteps(),ev=events();
-for(var k=1;k<=last;k++){(function(day){var c=el('div',null,'day'+(day==td?' today':'')+(day==sel?' sel':''));c.appendChild(el('span',+day.slice(8)));ev.filter(function(e){return e[2]==day}).forEach(function(e){var p=el('i',e[0]);p.style.background=T[e[1]][1];c.appendChild(p)});st.filter(function(s){return s.date==day}).forEach(function(s){var p=el('i',s.text,'st');p.style.borderColor=T[s.ev[1]][1];c.appendChild(p)});c.onclick=function(){sel=day;render()};g.appendChild(c)})(iso(new Date(cur.getFullYear(),cur.getMonth(),k)))}
-var o=$('detail');o.textContent='';if(sel){o.appendChild(el('h2',fm(sel)));var any=0;ev.filter(function(e){return e[2]==sel}).forEach(function(e){any=1;o.appendChild(el('p',e[0]+': the steps leading up to it'));steps(e).forEach(function(s){o.appendChild(row(s))})});st.filter(function(s){return s.date==sel}).forEach(function(s){any=1;o.appendChild(row(s))});if(!any)o.appendChild(el('p','Nothing planned this day.'))}}
-Object.keys(T).forEach(function(k){$('at').add(new Option(T[k][0],k));var b=el('button',T[k][0],'chip');b.style.background=T[k][1];b.onclick=function(){off[k]=!off[k];b.style.opacity=off[k]?.35:1;render()};$('filters').appendChild(b)});
-$('prev').onclick=function(){cur.setMonth(cur.getMonth()-1);render()};$('nx').onclick=function(){cur.setMonth(cur.getMonth()+1);render()};$('today').onchange=function(){if(this.value){cur=d(this.value);cur.setDate(1);render()}};
-$('add').onclick=function(){var n=$('an').value.trim(),a=$('ad').value;if(!n||!a){$('st').textContent='Add a name and a date.';return}if(!BASE.concat(S.added).some(function(e){return e[0]==n&&e[2]==a}))S.added.push([n,$('at').value,a]);save();cur=d(a);cur.setDate(1);sel=a;$('st').textContent='Added with '+T[$('at').value][2].length+' reminders.';render()};
-$('reset').onclick=function(e){e.preventDefault();S={added:[],done:{}};save();sel=null;render()};
-$('ics').onclick=function(){var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//B4K demo//EN'];allSteps().forEach(function(s,i){var a=s.date.replace(/-/g,'');L.push('BEGIN:VEVENT','UID:b4kdemo-'+i+'-'+a,'DTSTAMP:20270101T000000Z','DTSTART:'+a+'T090000','DURATION:PT30M','SUMMARY:DEMO '+s.text.replace(/[,;]/g,'\\$&')+' ('+s.ev[0]+')','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Reminder','TRIGGER:PT0M','END:VALARM','END:VEVENT')});L.push('END:VCALENDAR');var a=el('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));a.download='demo-marketing-reminders.ics';document.body.appendChild(a);a.click();a.remove()};
-render();
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Action board | Bricks 4 Kidz Franklin</title>
+<style>*{box-sizing:border-box}body{margin:0;font:16px/1.4 system-ui,Arial,sans-serif;color:#111;background:#fff}main{max-width:760px;margin:0 auto;padding:14px}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:22px 0 6px;border-bottom:2px solid #111;padding-bottom:4px}.sub{color:#555;font-size:13px;margin:4px 0}
+.clock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.clock div{border:1px solid #999;padding:8px}.clock b{display:block;font-size:22px}.clock span{font-size:12px}
+.row{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #ddd;cursor:pointer}.row input{width:22px;height:22px;flex:none;margin:0}.row .d{width:92px;flex:none;font-size:13px;font-weight:700}.row .t{flex:1;min-width:0}.row small{display:block;color:#555;overflow-wrap:anywhere}
+.late .d,.late .flag{color:#c00}.flag{font-weight:700;font-size:12px}.done .t{text-decoration:line-through;color:#777}.act .t{font-weight:700}.step{padding-left:18px}
+button{font:inherit;font-size:14px;border:1px solid #111;background:#fff;padding:6px 11px;margin:0 6px 6px 0}button[aria-pressed=true]{background:#111;color:#fff}
+summary{font-weight:700;padding:10px 0;cursor:pointer;border-bottom:1px solid #999}a{color:#0645ad}</style></head><body><main>
+<h1>Bricks 4 Kidz Franklin: action board</h1>
+<p class="sub" id="today"></p>
+<p class="sub">Ticks are saved only in this browser. To change the list for everyone, <a href="https://github.com/bricks4kidz-franklin/tools/edit/main/actions.txt">edit the action list</a> (needs the GitHub sign-in; shows here in a few minutes). Step dates are suggested.</p>
+<div class="clock" id="clock"></div>
+<div id="filters" style="margin-top:12px"></div>
+<h2>Late</h2><div id="late"></div>
+<h2>Do next</h2><div id="next"></div>
+<h2>Full plan</h2><div id="all"></div>
+</main><script>
+var items=[],actions=[],type='All',ticks={};try{ticks=JSON.parse(localStorage.b4kboard||'{}')}catch(e){}
+var now=new Date(),T=iso(now);
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function dt(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2])}
+function fm(s){return dt(s).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}
+function days(s){return Math.round((dt(s)-dt(T))/864e5)}
+function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+function parse(txt){var a=null;txt.split(/\r?\n/).forEach(function(l){l=l.trim();if(!l||l[0]=='#')return;var step=l[0]=='-';if(step)l=l.slice(1).trim();var p=l.split('|').map(function(x){return x.trim()});if(!/^\d{4}-\d\d-\d\d$/.test(p[0]))return;var done=p.length>2&&p[p.length-1].toLowerCase()=='done';if(done)p.pop();
+if(step){if(!a)return;var s={date:p[0],text:p.slice(1).join(' | '),type:a.type,act:a,done:done,id:p[0]+'|'+a.title+'|'+p.slice(1).join(' ')};a.steps.push(s);items.push(s)}else{a={date:p[0],type:p[1]||'',text:p.slice(2).join(' | '),title:p.slice(2).join(' | '),done:done,steps:[],isAct:true,id:p[0]+'|'+p.slice(2).join(' ')};actions.push(a);items.push(a)}})}
+function isDone(i){return i.id in ticks?ticks[i.id]:i.done}
+function row(i,context){var late=!isDone(i)&&i.date<T,l=el('label',null,'row'+(late?' late':'')+(isDone(i)?' done':'')+(i.isAct?' act':' step')),c=el('input');c.type='checkbox';c.checked=isDone(i);c.onchange=function(){ticks[i.id]=c.checked;try{localStorage.b4kboard=JSON.stringify(ticks)}catch(e){}render()};
+var t=el('span',null,'t');t.appendChild(el('span',i.text));var sub=i.type;if(context&&!i.isAct)sub+=' · for '+i.act.title+' ('+fm(i.act.date)+')';t.appendChild(el('small',sub));
+var d=el('span',fm(i.date),'d'),n=days(i.date);if(context&&!isDone(i))d.appendChild(el('small',late?'LATE '+(-n)+'d':n==0?'TODAY':'in '+n+'d','flag'));l.appendChild(c);l.appendChild(d);l.appendChild(t);return l}
+var open={};
+function render(){var vis=function(i){return type=='All'||i.type==type};var by=items.filter(vis).slice().sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:0});
+var late=document.getElementById('late'),next=document.getElementById('next'),all=document.getElementById('all');late.textContent=next.textContent=all.textContent='';
+var L=by.filter(function(i){return !isDone(i)&&i.date<T});L.forEach(function(i){late.appendChild(row(i,1))});if(!L.length)late.appendChild(el('p','Nothing late.','sub'));
+by.filter(function(i){return !isDone(i)&&i.date>=T}).slice(0,8).forEach(function(i){next.appendChild(row(i,1))});
+var m={};actions.filter(vis).sort(function(a,b){return a.date<b.date?-1:1}).forEach(function(a){(m[a.date.slice(0,7)]=m[a.date.slice(0,7)]||[]).push(a)});
+Object.keys(m).forEach(function(k){var d=el('details'),s=el('summary',dt(k+'-01').toLocaleDateString('en-US',{month:'long',year:'numeric'})+' ('+m[k].length+')');d.appendChild(s);d.open=!!open[k];d.ontoggle=function(){open[k]=d.open};m[k].forEach(function(a){d.appendChild(row(a));a.steps.forEach(function(x){d.appendChild(row(x))})});all.appendChild(d)})}
+document.getElementById('today').textContent='Today: '+now.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+fetch('actions.txt?v='+Date.now()).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(x){parse(x);
+var c=document.getElementById('clock');actions.filter(function(a){return a.type!='Monthly'&&a.date>=T}).sort(function(a,b){return a.date<b.date?-1:1}).filter(function(a){return /early bird|info email|launch|Spring break|first dibs|Week 1:/.test(a.title)}).slice(0,3).forEach(function(a){var d=el('div');d.appendChild(el('b',days(a.date)+' days'));d.appendChild(el('span',a.title+', '+fm(a.date)));c.appendChild(d)});
+var types=['All'];actions.forEach(function(a){if(types.indexOf(a.type)<0)types.push(a.type)});var f=document.getElementById('filters');types.forEach(function(k){var b=el('button',k);b.type='button';b.setAttribute('aria-pressed',k==type);b.onclick=function(){type=k;[].forEach.call(f.children,function(x){x.setAttribute('aria-pressed',x.textContent==k)});render()};f.appendChild(b)});
+open[T.slice(0,7)]=true;open['2027-01']=true;render()}).catch(function(){document.getElementById('next').textContent='The action list did not load. Refresh the page.'});
 </script></body></html>
