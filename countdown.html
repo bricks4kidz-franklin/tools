@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Countdown to 2027 | Bricks 4 Kidz Franklin</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@700&amp;display=swap">
+</head>
+<body style="margin:0;padding:0;font-family:Barlow,Arial,Helvetica,sans-serif">
+<div id="clock" role="timer" aria-label="Time left until midnight January 1, 2027 Central time" style="display:flex;gap:8px;box-sizing:border-box;height:92px;padding:8px;overflow:hidden"></div>
+<div id="party" style="display:none;box-sizing:border-box;height:92px;align-items:center;color:#BEFA32;font-weight:700;font-size:clamp(20px,6vw,28px);line-height:1.15;text-transform:uppercase;text-shadow:0 0 12px rgba(190,250,50,.8)">&#127878; 2027 is here! Happy New Year!</div>
+<script>
+(function(){
+var target=Date.UTC(2027,0,1,6,0,0);
+var units=[['Days','#FFD500'],['Hours','#BEFA32'],['Mins','#FF2EC4'],['Secs','#B44DFF']];
+var clock=document.getElementById('clock'),nums=[];
+units.forEach(function(u){
+var box=document.createElement('div');
+box.style.cssText='flex:1 1 0;min-width:0;box-sizing:border-box;text-align:center;padding:12px 2px 0;background:rgba(4,28,68,.75);border:2px solid '+u[1]+';box-shadow:0 0 10px '+u[1];
+var n=document.createElement('div');n.style.cssText='color:#FFFFFF;font-weight:700;font-size:clamp(24px,9vw,34px);line-height:1;font-variant-numeric:tabular-nums';
+var l=document.createElement('div');l.style.cssText='font-weight:700;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin-top:6px;color:'+u[1];
+l.textContent=u[0];box.appendChild(n);box.appendChild(l);clock.appendChild(box);nums.push(n);
+});
+var timer=null;
+function pad(v){return v<10?'0'+v:String(v);}
+function tick(){
+var left=target-Date.now();
+if(left<=0){
+clock.style.display='none';document.getElementById('party').style.display='flex';
+if(timer){clearInterval(timer);timer=null;}
+return false;
+}
+var s=Math.floor(left/1000);
+var v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
+for(var i=0;i<4;i++){nums[i].textContent=i?pad(v[i]):String(v[i]);}
+return true;
+}
+if(tick()){timer=setInterval(tick,1000);}
+})();
+</script>
+</body>
+</html>
