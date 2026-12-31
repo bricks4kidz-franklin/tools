@@ -77,6 +77,8 @@ if($("bot").value)return;
 if(PREVIEW){show(n,true);return}
 b.disabled=true;b.textContent="Unlocking...";
 var c=window.AbortController?new AbortController():null,t=setTimeout(function(){if(c)c.abort()},12000);
+/* copy into the website's Contact Forms: form "Camp $50 sign-ups" */
+try{fetch("https://bricks4kidz.us/tennessee-franklin/",{method:"POST",mode:"no-cors",credentials:"omit",keepalive:true,body:new URLSearchParams({frm_action:"create",form_id:"5",form_key:"camp50signup","item_meta[0]":"","item_meta[43]":n,"item_meta[44]":m,"item_meta[45]":"Summer camp page","item_meta[46]":OVER?"Camp news":"New Year $50",item_key:""})}).catch(function(){})}catch(x){}
 fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},signal:c?c.signal:undefined,
 body:JSON.stringify({access_key:"415a037a-8731-4dfc-9207-40a06da3f014",subject:"Summer page unlock: "+n,from_name:"Summer camp page",name:n,email:m,offer:OVER?"Camp news":"New Year $50 ("+C+")",camp_emails:"Agreed on the form"})})
 .then(function(r){return r.json()}).then(function(j){if(j.success!==true)throw 0;show(n,true)})
