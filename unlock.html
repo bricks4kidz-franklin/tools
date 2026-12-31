@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Unlock $50 off | Bricks 4 Kidz Franklin</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;border-radius:0}html,body{margin:0;background:#E72840;color:#fff;font-family:Barlow,Arial,Helvetica,sans-serif;overflow:hidden}
+.box{max-width:460px;padding:12px 2px 0}
+.top{display:flex;align-items:center;gap:14px;margin:0 0 12px}
+.lock{width:52px;height:62px;flex:none;overflow:visible}
+.shackle{transition:transform .5s cubic-bezier(.3,1.8,.5,1);transform-origin:40px 30px}
+.open .shackle{transform:translateY(-9px) rotate(28deg)}
+h2{font-size:21px;line-height:1.1;text-transform:uppercase;margin:0}
+.meter{display:flex;gap:6px;margin:6px 0 12px;padding-top:6px}
+.meter i{flex:1;height:16px;background:rgba(0,0,0,.22);position:relative;transition:background .25s,transform .35s cubic-bezier(.3,2.2,.5,1)}
+.meter i:before,.meter i:after{content:"";position:absolute;top:-5px;width:26%;height:5px;background:inherit}
+.meter i:before{left:14%}.meter i:after{right:14%}
+.meter i.on{background:#FFD500;transform:translateY(-3px)}
+input{display:block;width:100%;height:48px;border:0;padding:0 14px;font-family:inherit;font-size:16px;color:#222;background:#fff;margin:0 0 8px;-webkit-appearance:none}
+input:focus,button:focus-visible,.go:focus-visible{outline:3px solid #FFD500;outline-offset:-3px}
+button,.go{display:block;width:100%;height:52px;border:0;background:#FFD500;color:#000;font-family:inherit;font-weight:700;font-size:16px;letter-spacing:1px;text-transform:uppercase;cursor:pointer;text-align:center;text-decoration:none;line-height:52px}
+.s{font-size:12px;line-height:1.35;margin:8px 0 0}
+.err{font-weight:700;font-size:14px;color:#FFD500;margin:6px 0 0}.err:empty{display:none}
+.code{display:flex;justify-content:center;gap:3px;background:#fff;border-top:6px solid #FFD500;color:#072C66;font-size:clamp(24px,8vw,34px);font-weight:700;padding:14px 4px;margin:0 0 10px;user-select:all;-webkit-user-select:all}
+.code span{display:inline-block}
+#copy{background:#fff;color:#072C66;margin:0 0 8px}
+.hp{position:absolute;left:-9999px}[hidden]{display:none!important}
+.fx{position:fixed;inset:0;pointer-events:none;overflow:hidden}.fx b{position:absolute;width:18px;height:10px}
+@media (prefers-reduced-motion:no-preference){
+.lock{animation:wig 3.5s ease-in-out infinite}.open .lock{animation:pop .7s cubic-bezier(.3,1.8,.5,1)}
+#btn.ready{animation:pulse 1.4s ease-in-out infinite}
+.code span{animation:drop .45s cubic-bezier(.3,1.8,.5,1) both}
+}
+@keyframes wig{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-9deg)}90%{transform:rotate(8deg)}95%{transform:rotate(-4deg)}}
+@keyframes pop{0%{transform:scale(.5)}100%{transform:scale(1)}}
+@keyframes pulse{50%{transform:scale(1.035)}}
+@keyframes drop{from{transform:translateY(-30px) scale(.4);opacity:0}to{transform:none;opacity:1}}
+</style></head><body>
+<div class="box" id="box">
+<div class="top"><svg class="lock" viewBox="0 0 52 62" aria-hidden="true"><path class="shackle" d="M12 30V18a14 14 0 0 1 28 0v12" fill="none" stroke="#fff" stroke-width="7"/><rect x="10" y="23" width="12" height="6" fill="#FFD500"/><rect x="30" y="23" width="12" height="6" fill="#FFD500"/><rect x="3" y="29" width="46" height="31" fill="#FFD500"/><circle cx="26" cy="42" r="5" fill="#072C66"/><rect x="23.5" y="43" width="5" height="10" fill="#072C66"/></svg>
+<h2 id="h" aria-live="polite">Insert your details to unlock your $50</h2></div>
+<div class="meter" id="meter" aria-hidden="true"><i></i><i></i><i></i></div>
+<form id="f" novalidate>
+<input id="n" autocomplete="name" placeholder="Parent name" aria-label="Parent name" maxlength="80">
+<input id="m" type="email" autocomplete="email" placeholder="Parent email" aria-label="Parent email" maxlength="120">
+<input class="hp" id="bot" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button id="btn">Unlock my $50</button>
+<p class="err" id="err" role="status"></p>
+<p class="s">By unlocking you agree to camp news emails from Bricks 4 Kidz Franklin. Unsubscribe any time.</p>
+</form>
+<div id="done" hidden>
+<div id="offer"><div class="code" id="code"></div>
+<button type="button" id="copy">Copy code</button></div>
+<a class="go" target="_blank" rel="noopener" href="https://my.bricks4kidznow.com/profile.php?id=2813269">Pick your weeks &rsaquo;</a>
+<p class="s" id="after">Enter the code at checkout by January 10.</p>
+<p class="err" id="warn"></p>
+</div>
+</div>
+<div class="fx" id="fx" aria-hidden="true"></div>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var C=atob("QjRLQlVJTEQ1MA=="),calm=matchMedia("(prefers-reduced-motion: reduce)").matches,PREVIEW=/[?&]preview=1/.test(location.search);
+var OVER=Date.now()>=Date.parse("2027-01-11T00:00:00-06:00");
+if(OVER){$("h").textContent="Get summer camp news and open spots";$("btn").textContent="Keep me posted"}
+function okName(){return $("n").value.trim().length>1}
+function okMail(){return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("m").value.trim())}
+function meter(){var k=okName()+okMail(),i=$("meter").children;for(var x=0;x<3;x++)i[x].className=x<k?"on":"";$("btn").className=k===2?"ready":""}
+$("n").oninput=$("m").oninput=function(){$("err").textContent="";meter()};
+function burst(){var fx=$("fx");if(calm||!fx.animate)return;var col=["#FFD500","#fff","#007CC6","#10AE4E","#BEFA32","#FF8200"];
+for(var i=0;i<34;i++){var p=document.createElement("b"),dx=(Math.random()-.5)*innerWidth,up=40+Math.random()*90,r=(Math.random()-.5)*540;p.style.cssText="left:"+(Math.min(innerWidth,460)/2)+"px;top:90px;background:"+col[i%6];fx.appendChild(p);
+p.animate([{transform:"translate(0,0) scale(.2)",opacity:1},{transform:"translate("+dx*.6+"px,"+(-up)+"px) rotate("+r/2+"deg)",opacity:1,offset:.4},{transform:"translate("+dx+"px,"+(150+Math.random()*180)+"px) rotate("+r+"deg)",opacity:0}],{duration:1300+Math.random()*600,easing:"ease-out",fill:"forwards"})}
+setTimeout(function(){fx.innerHTML=""},2100)}
+$("f").onsubmit=function(e){e.preventDefault();
+var n=$("n").value.trim(),m=$("m").value.trim(),b=$("btn"),label=b.textContent;
+if(!okName()){$("err").textContent="Please enter your name.";$("n").focus();return}
+if(!okMail()){$("err").textContent="Please enter a valid email.";$("m").focus();return}
+if($("bot").value)return;
+if(PREVIEW){show(n,true);return}
+b.disabled=true;b.textContent="Unlocking...";
+var c=window.AbortController?new AbortController():null,t=setTimeout(function(){if(c)c.abort()},12000);
+fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},signal:c?c.signal:undefined,
+body:JSON.stringify({access_key:"415a037a-8731-4dfc-9207-40a06da3f014",subject:"Summer page unlock: "+n,from_name:"Summer camp page",name:n,email:m,offer:OVER?"Camp news":"New Year $50 ("+C+")",camp_emails:"Agreed on the form"})})
+.then(function(r){return r.json()}).then(function(j){if(j.success!==true)throw 0;show(n,true)})
+.catch(function(){if(OVER){b.disabled=false;b.textContent=label;$("err").textContent="It did not send. Please try again."}else show(n,false)})
+.then(function(){clearTimeout(t)})};
+function show(n,ok){$("f").hidden=true;$("done").hidden=false;$("box").className="box open";
+var i=$("meter").children;for(var x=0;x<3;x++)i[x].className="on";
+$("h").textContent=(OVER?"Thank you, ":"Unlocked! Thank you, ")+n.split(" ")[0]+"!";
+if(OVER){$("offer").hidden=true;$("after").textContent="You're on the list."}
+else C.split("").forEach(function(ch,k){var s=document.createElement("span");s.textContent=ch;s.style.animationDelay=(.25+k*.08)+"s";$("code").appendChild(s)});
+if(!ok)$("warn").textContent="We could not save your email, but your code still works.";
+burst()}
+$("copy").onclick=function(){var b=this;function done(){b.textContent="Copied!"}
+function old(){var r=document.createRange(),s=getSelection();r.selectNodeContents($("code"));s.removeAllRanges();s.addRange(r);try{document.execCommand("copy")?done():b.textContent="Press and hold the code to copy"}catch(e){b.textContent="Press and hold the code to copy"}}
+navigator.clipboard?navigator.clipboard.writeText(C).then(done,old):old()};
+})();
+</script></body></html>
