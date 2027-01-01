@@ -426,3 +426,13 @@
 2027-01-01 | Camp | Claim the My Kid Camp listing (Bricks 4 Kidz Franklin) so we control dates and prices https://mykidcamp.com/for-hosts/auth
 2027-01-01 | Camp | Claim the USA Kid Camp listing so we control dates and prices https://usakidcamp.com/claim?camp=bricks4kidz-franklin-nashville-tn
 2027-01-01 | Camp | Portal fix, Valentine Kidz Night Out description: change the typo sp43ot to spot https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=2947554
+
+2027-01-04 | Post | Press release push (New Year 2027)
+- 2027-01-04 | Review and approve the press release text (Instinct delivers it before Monday)
+- 2027-01-04 | Post the release on openPR https://www.openpr.com/news/submit.html
+- 2027-01-04 | Email the release and pitch to each outlet news@williamsonsource.com contact@williamsonherald.com info@franklinis.com editor@williamsonscene.com hello@brentwoodjournal.com eobrien@gcanews.com https://brentwoodnolensvillerecord.com/contact
+- 2027-01-04 | Send it through the chamber release form https://williamsonchamber.com/submit-press-release
+- 2027-01-04 | Submit the events on Nashville Guru and Nashville Parent https://nashvilleguru.com/contact/submit-an-event https://nashvilleparent.com/submit-events
+- 2027-01-04 | Add the Macaroni KID event (Submit an Event) https://franklintn.macaronikid.com/events
+- 2027-01-04 | Fix ages to 5-12 and refresh the Tennessee Firefly listing https://tnfirefly.com/summer-camps/submit
+- 2027-01-04 | Add us to the free directory The Best Camps http://thebestcamps.com/submit.html
