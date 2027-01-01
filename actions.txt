@@ -418,3 +418,10 @@
 2027-01-15 | Standing | Homeschool newsletters: helpful content first, soft extracurricular line at bottom, never a pitch
 
 # Add | IMPORTANT after an action title to flag it red on the board.
+
+2027-01-01 | Camp | Portal fix, Week 6 full day: change the start time from 9:00 PM to 9:00 AM https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=3562346
+2027-01-01 | Camp | Portal fix, Week 9 afternoon half day: change the start time from 9:00 AM to 12:30 PM https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=3562352
+2027-01-01 | Camp | Portal fix, Week 2: change the title end time from 3:00 to 3:30 PM (GWA runs 9:00 to 3:30) https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=3562321
+2027-01-01 | Camp | Claim the Summerly listing so we control dates and prices https://summerly.camp/claim/bricks4kidz-franklin-nashville
+2027-01-01 | Camp | Claim the My Kid Camp listing (Bricks 4 Kidz Franklin) so we control dates and prices https://mykidcamp.com/for-hosts/auth
+2027-01-01 | Camp | Claim the USA Kid Camp listing so we control dates and prices https://usakidcamp.com/claim?camp=bricks4kidz-franklin-nashville-tn
