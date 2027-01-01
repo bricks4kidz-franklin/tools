@@ -438,3 +438,5 @@
 - 2027-01-04 | Add us to the free directory The Best Camps http://thebestcamps.com/submit.html
 - 2027-01-04 | Nashville Fun For Families calendar (submit 10 or more days ahead, organizer details required) https://nashvillefunforfamilies.com/add-your-event
 - 2027-01-04 | Fill Your Days Nashville (paste the event link, they pull the details) https://nashville.fillyourdays.com/submit
+
+2027-01-01 | Camp | Claim the CampityCamp listing (free claim only, do not pay the $120 a year). It points to the dead 2026 page and shows old prices https://www.campitycamp.com/camps/claim/2740
