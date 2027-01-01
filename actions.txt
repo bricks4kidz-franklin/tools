@@ -436,3 +436,5 @@
 - 2027-01-04 | Add the Macaroni KID event (Submit an Event) https://franklintn.macaronikid.com/events
 - 2027-01-04 | Fix ages to 5-12 and refresh the Tennessee Firefly listing https://tnfirefly.com/summer-camps/submit
 - 2027-01-04 | Add us to the free directory The Best Camps http://thebestcamps.com/submit.html
+- 2027-01-04 | Nashville Fun For Families calendar (submit 10 or more days ahead, organizer details required) https://nashvillefunforfamilies.com/add-your-event
+- 2027-01-04 | Fill Your Days Nashville (paste the event link, they pull the details) https://nashville.fillyourdays.com/submit
