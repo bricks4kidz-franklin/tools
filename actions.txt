@@ -425,3 +425,4 @@
 2027-01-01 | Camp | Claim the Summerly listing so we control dates and prices https://summerly.camp/claim/bricks4kidz-franklin-nashville
 2027-01-01 | Camp | Claim the My Kid Camp listing (Bricks 4 Kidz Franklin) so we control dates and prices https://mykidcamp.com/for-hosts/auth
 2027-01-01 | Camp | Claim the USA Kid Camp listing so we control dates and prices https://usakidcamp.com/claim?camp=bricks4kidz-franklin-nashville-tn
+2027-01-01 | Camp | Portal fix, Valentine Kidz Night Out description: change the typo sp43ot to spot https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=2947554
