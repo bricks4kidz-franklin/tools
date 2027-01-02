@@ -424,7 +424,7 @@
 2027-01-01 | Camp | Portal fix, Week 2: change the title end time from 3:00 to 3:30 PM (GWA runs 9:00 to 3:30) https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=3562321
 2027-01-01 | Camp | Claim the Summerly listing so we control dates and prices https://summerly.camp/claim/bricks4kidz-franklin-nashville
 2027-01-01 | Camp | Claim the My Kid Camp listing (Bricks 4 Kidz Franklin) so we control dates and prices https://mykidcamp.com/for-hosts/auth
-2027-01-01 | Camp | Claim the USA Kid Camp listing so we control dates and prices https://usakidcamp.com/claim?camp=bricks4kidz-franklin-nashville-tn
+2027-01-01 | Camp | Claim the USA Kid Camp listing so we control dates and prices https://usakidcamp.com/claim?camp=bricks4kidz-franklin-nashville-tn | done
 2027-01-01 | Camp | Portal fix, Valentine Kidz Night Out description: change the typo sp43ot to spot https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=2947554
 
 2027-01-04 | Post | Press release push (New Year 2027)
@@ -439,7 +439,7 @@
 - 2027-01-04 | Nashville Fun For Families calendar (submit 10 or more days ahead, organizer details required) https://nashvillefunforfamilies.com/add-your-event
 - 2027-01-04 | Fill Your Days Nashville (paste the event link, they pull the details) https://nashville.fillyourdays.com/submit
 
-2027-01-01 | Camp | Claim the CampityCamp listing (free claim only, do not pay the $120 a year). It points to the dead 2026 page and shows old prices https://www.campitycamp.com/camps/claim/2740
+2027-01-01 | Camp | SKIPPED: CampityCamp listing claim, you decided not to | done
 
 2027-01-08 | Camp | Meet Rachel at George Washington Academy (next couple of weeks): bring the $200 charity check for the Labor Day space use, get the summer weeks confirmed in writing and permission to use the school name
 2027-01-08 | Camp | After Rachel confirms in writing: change the Week 6 (Jul 5-9) portal location to George Washington Academy (Dance Mania is fully booked that week). Three listings, links in order: full day, morning, afternoon https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=3562346 https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=3562347 https://my.bricks4kidznow.com/profile.php?id=2813269&selected_schedule=3562348
