@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Summer camp offer | Bricks 4 Kidz Franklin</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;border-radius:0}html,body{margin:0;height:100%;background:transparent;color:#fff;font-family:Barlow,Arial,Helvetica,sans-serif;overflow:hidden}
+.w{height:100%;display:flex;flex-direction:column}.studs{flex:none;display:flex;justify-content:space-around;padding:0 3%}.studs i{width:7%;height:16px;background:#E72840}.card{min-height:0;overflow:auto;background:#E72840;padding:22px}.tag{display:inline-block;background:#10AE4E;font-weight:700;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;padding:8px 12px;margin:0 0 14px}.big{font-weight:700;font-size:48px;line-height:1;margin:0 0 6px}.sub{font-weight:700;font-size:18px;text-transform:uppercase;margin:0 0 18px}.box{max-width:460px}details{font-size:14px;line-height:1.5;margin:14px 0 0}summary{cursor:pointer;font-weight:700;letter-spacing:1px;text-transform:uppercase}details p{margin:8px 0 0}@media (max-height:520px){.card{padding:12px 18px}.tag{font-size:12px;padding:5px 9px;margin:0 0 8px}.big{font-size:36px;margin:0}.sub{font-size:15px;margin:0 0 8px}.lock{width:36px;height:42px}h2{font-size:17px}.top{margin:0 0 4px}.meter{margin:2px 0 8px}input{height:40px;margin:0 0 6px}button,.go{height:44px;line-height:44px}}
+.top{display:flex;align-items:center;gap:14px;margin:0 0 12px}
+.lock{width:52px;height:62px;flex:none;overflow:visible}
+
+.open .shackle{transform:translateY(-9px) rotate(28deg)}
+h2{font-size:21px;line-height:1.1;text-transform:uppercase;margin:0}
+.meter{display:flex;gap:6px;margin:6px 0 12px;padding-top:6px}
+.meter i{flex:1;height:16px;background:rgba(0,0,0,.22);position:relative;}
+.meter i:before,.meter i:after{content:"";position:absolute;top:-5px;width:26%;height:5px;background:inherit}
+.meter i:before{left:14%}.meter i:after{right:14%}
+.meter i.on{background:#FFD500}
+input{display:block;width:100%;height:48px;border:0;padding:0 14px;font-family:inherit;font-size:16px;color:#222;background:#fff;margin:0 0 8px;-webkit-appearance:none}
+input:focus,button:focus-visible,.go:focus-visible{outline:3px solid #FFD500;outline-offset:-3px}
+button,.go{display:block;width:100%;height:52px;border:0;background:#FFD500;color:#000;font-family:inherit;font-weight:700;font-size:16px;letter-spacing:1px;text-transform:uppercase;cursor:pointer;text-align:center;text-decoration:none;line-height:52px}
+.s{font-size:12px;line-height:1.35;margin:8px 0 0}
+.err{font-weight:700;font-size:14px;color:#FFD500;margin:6px 0 0}.err:empty{display:none}
+.code{display:flex;justify-content:center;gap:3px;background:#fff;border-top:6px solid #FFD500;color:#072C66;font-size:clamp(24px,8vw,34px);font-weight:700;padding:14px 4px;margin:0 0 10px;user-select:all;-webkit-user-select:all}
+.code span{display:inline-block}
+#copy{background:#fff;color:#072C66;margin:0 0 8px}
+.hp{position:absolute;left:-9999px}[hidden]{display:none!important}
+</style></head><body>
+<div class="w"><div class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="card">
+<div class="tag">New Year Offer · Only 30 Spots</div>
+<div class="big">$50 OFF</div>
+<div class="sub">each full week, for each child</div>
+<div class="box" id="box">
+<div class="top"><svg class="lock" viewBox="0 0 52 62" aria-hidden="true"><path class="shackle" d="M12 30V18a14 14 0 0 1 28 0v12" fill="none" stroke="#fff" stroke-width="7"/><rect x="10" y="23" width="12" height="6" fill="#FFD500"/><rect x="30" y="23" width="12" height="6" fill="#FFD500"/><rect x="3" y="29" width="46" height="31" fill="#FFD500"/><circle cx="26" cy="42" r="5" fill="#072C66"/><rect x="23.5" y="43" width="5" height="10" fill="#072C66"/></svg>
+<h2 id="h" aria-live="polite">Insert your details to unlock your $50</h2></div>
+<div class="meter" id="meter" aria-hidden="true"><i></i><i></i><i></i></div>
+<form id="f" novalidate>
+<input id="n" autocomplete="name" placeholder="Parent name" aria-label="Parent name" maxlength="80">
+<input id="m" type="email" autocomplete="email" placeholder="Parent email" aria-label="Parent email" maxlength="120">
+<input class="hp" id="bot" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button id="btn">Unlock my $50</button>
+<p class="err" id="err" role="status"></p>
+<p class="s">By unlocking you agree to camp news emails from Bricks 4 Kidz Franklin. Unsubscribe any time.</p>
+</form>
+<div id="done" hidden>
+<div id="offer"><div class="code" id="code"></div>
+<button type="button" id="copy">Copy code</button></div>
+<a class="go" target="_blank" rel="noopener" href="https://my.bricks4kidznow.com/profile.php?id=2813269">Pick your weeks &rsaquo;</a>
+<p class="s" id="after">Enter the code at checkout by January 10.</p>
+<p class="err" id="warn"></p>
+</div>
+</div><details><summary>Offer details</summary><p>$50 off per child on every full-day week, Weeks 1 to 10 (including the 4-day Week 1). Not valid on Memorial Day or half-day. First 30 discounted weeks, through January 10, 2027 at 11:59 PM CT. Enter at checkout; not combinable with other offers. Refunds follow the cancellation policy shown at registration.</p></details>
+</div></div>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+var C=atob("QjRLQlVJTEQ1MA=="),PREVIEW=/[?&]preview=1/.test(location.search);
+var OVER=Date.now()>=Date.parse("2027-01-11T00:00:00-06:00");
+if(OVER){$("h").textContent="Get summer camp news and open spots";$("btn").textContent="Keep me posted"}
+function okName(){return $("n").value.trim().length>1}
+function okMail(){return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("m").value.trim())}
+function meter(){var k=okName()+okMail(),i=$("meter").children;for(var x=0;x<3;x++)i[x].className=x<k?"on":""}
+$("n").oninput=$("m").oninput=function(){$("err").textContent="";meter()};
+$("f").onsubmit=function(e){e.preventDefault();
+var n=$("n").value.trim(),m=$("m").value.trim(),b=$("btn"),label=b.textContent;
+if(!okName()){$("err").textContent="Please enter your name.";$("n").focus();return}
+if(!okMail()){$("err").textContent="Please enter a valid email.";$("m").focus();return}
+if($("bot").value)return;
+if(PREVIEW){show(n,true);return}
+b.disabled=true;b.textContent="Unlocking...";
+var c=window.AbortController?new AbortController():null,t=setTimeout(function(){if(c)c.abort()},12000);
+/* copy into the website's Contact Forms: form "Camp $50 sign-ups" */
+try{fetch("https://bricks4kidz.us/tennessee-franklin/",{method:"POST",mode:"no-cors",credentials:"omit",keepalive:true,body:new URLSearchParams({frm_action:"create",form_id:"5",form_key:"camp50signup","item_meta[0]":"","item_meta[43]":n,"item_meta[44]":m,"item_meta[45]":"Website pop-up","item_meta[46]":OVER?"Camp news":"New Year $50",item_key:""})}).catch(function(){})}catch(x){}
+fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},signal:c?c.signal:undefined,
+body:JSON.stringify({access_key:"415a037a-8731-4dfc-9207-40a06da3f014",subject:"Website pop-up sign-up: "+n,from_name:"Website pop-up",name:n,email:m,offer:OVER?"Camp news":"New Year $50 ("+C+")",camp_emails:"Agreed on the form"})})
+.then(function(r){return r.json()}).then(function(j){if(j.success!==true)throw 0;show(n,true)})
+.catch(function(){if(OVER){b.disabled=false;b.textContent=label;$("err").textContent="It did not send. Please try again."}else show(n,false)})
+.then(function(){clearTimeout(t)})};
+function show(n,ok){$("f").hidden=true;$("done").hidden=false;$("box").className="box open";
+var i=$("meter").children;for(var x=0;x<3;x++)i[x].className="on";
+$("h").textContent=(OVER?"Thank you, ":"Unlocked! Thank you, ")+n.split(" ")[0]+"!";
+if(OVER){$("offer").hidden=true;$("after").textContent="You're on the list."}
+else C.split("").forEach(function(ch,k){var s=document.createElement("span");s.textContent=ch;$("code").appendChild(s)});
+if(!ok)$("warn").textContent="We could not save your email, but your code still works.";}
+$("copy").onclick=function(){var b=this;function done(){b.textContent="Copied!"}
+function old(){var r=document.createRange(),s=getSelection();r.selectNodeContents($("code"));s.removeAllRanges();s.addRange(r);try{document.execCommand("copy")?done():b.textContent="Press and hold the code to copy"}catch(e){b.textContent="Press and hold the code to copy"}}
+navigator.clipboard?navigator.clipboard.writeText(C).then(done,old):old()};
+})();
+</script></body></html>
